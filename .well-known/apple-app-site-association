@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["9739GUD9GY.com.platr.app"],
+        "appID": "9739GUD9GY.com.platr.app",
+        "paths": ["/place/*", "/party/*"],
+        "components": [
+          { "/": "/place/*" },
+          { "/": "/party/*" }
+        ]
+      }
+    ]
+  }
+}
